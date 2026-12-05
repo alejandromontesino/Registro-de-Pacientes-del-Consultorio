@@ -284,18 +284,15 @@ Las consultas SQL de los reportes están en `consultasReportes.sql`: control ven
 ---
 
 ## Documentación de análisis y diseño
-
-> Completar antes de la entrega con los archivos reales de la carpeta `docs/`.
-
 | Entregable | Archivo |
 |---|---|
-| Modelo del dominio | `docs/` *(pendiente)* |
-| Requisitos funcionales y no funcionales | `docs/` *(pendiente)* |
-| Diagrama de casos de uso y descripción expandida | `docs/` *(pendiente)* |
-| Diagrama de clases del diseño | `docs/` *(pendiente)* |
-| Diagramas de secuencia (inserción, eliminación, modificación, vencidos) | `docs/` *(pendiente)* |
-| Diagrama de estados del paciente | `docs/` *(pendiente)* |
-| Modelo entidad-relación y modelo relacional en 3FN | `docs/` *(pendiente)* |
+| Modelo del dominio | `docs/Diagramas |
+| Requisitos funcionales y no funcionales | docs/Diagramas |
+| Diagrama de casos de uso y descripción expandida | docs/Diagramas |
+| Diagrama de clases del diseño | docs/Diagramas |
+| Diagramas de secuencia (inserción, eliminación, modificación, vencidos) | docs/Diagramas |
+| Diagrama de estados del paciente | docs/Diagramas |
+| Modelo entidad-relación y modelo relacional en 3FN | docs/Diagramas |
 
 ---
 
